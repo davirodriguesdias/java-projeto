@@ -1,6 +1,6 @@
-package service;
+package com.agenda.service;
 
-import model.Contato;
+import com.agenda.model.Contato;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.stream.Collectors;

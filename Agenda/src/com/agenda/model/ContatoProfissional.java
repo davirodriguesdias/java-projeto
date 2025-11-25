@@ -1,4 +1,4 @@
-package model;
+package com.agenda.model;
 
 public class ContatoProfissional extends Contato {
 

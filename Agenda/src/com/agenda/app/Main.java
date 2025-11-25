@@ -1,7 +1,7 @@
-package app;
+package com.agenda.app;
 
-import model.*;
-import service.Agenda;
+import com.agenda.model.*;
+import com.agenda.service.Agenda;
 import java.time.LocalDate;
 import java.util.List;
 import java.util.Scanner;
