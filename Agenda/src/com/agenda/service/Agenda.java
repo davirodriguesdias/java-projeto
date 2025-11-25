@@ -29,7 +29,6 @@ public class Agenda {
                 .collect(Collectors.toList());
     }
 
-    //pausado aqui
 
     public List<Contato> buscarPorEmail(String email) {
         String termo = email.toLowerCase();

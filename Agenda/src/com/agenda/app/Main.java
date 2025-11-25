@@ -12,13 +12,15 @@ public class Main {
         Scanner sc = new Scanner(System.in);
 
         while (true) {
-            System.out.println("\n1- Adicionar  2- Listar  3- Buscar  4- Editar  5- Remover  0- Sair");
+            System.out.println("=============AGENDA DO PROFESSOR BERG, O MELHOR===============");
+            System.out.println("\n1- Adicionar  \n2- Listar  \n3- Buscar  \n4- Editar  \n5- Remover  \n0- Sair");
             System.out.print("Opção: ");
-            String op = sc.nextLine().trim();
-            if (op.equals("0")) break;
+            String ope = sc.nextLine().trim();
 
-            switch (op) {
-                case "1": // adicionar
+            if (ope.equals("0")){ break; };
+
+            switch (ope) {
+                case "1": 
                     System.out.print("Nome: ");
                     String nome = sc.nextLine();
                     System.out.print("É pessoal (p) ou profissional (r)? ");
@@ -57,19 +59,19 @@ public class Main {
                     System.out.println("Contato adicionado.");
                     break;
 
-                case "2": // listar
+                case "2":
                     List<Contato> todos = agenda.listarTodos();
                     if (todos.isEmpty()) {
                         System.out.println("Agenda vazia.");
                     } else {
                         todos.forEach(ct -> {
-                            System.out.println("----------");
+                            System.out.println("------------");
                             System.out.println(ct);
                         });
                     }
                     break;
 
-                case "3": // buscar
+                case "3": 
                     System.out.print("Buscar por (1) Nome ou (2) Email? ");
                     String b = sc.nextLine();
                     if (b.equals("1")) {
@@ -83,14 +85,14 @@ public class Main {
                     }
                     break;
 
-                case "4": // editar (exemplo simples: recriar contato)
+                case "4": 
                     System.out.print("Nome do contato a editar: ");
                     String antigo = sc.nextLine();
                     List<Contato> encontrados = agenda.buscarPorNome(antigo);
                     if (encontrados.isEmpty()) {
                         System.out.println("Não encontrado.");
                     } else {
-                        // pega o primeiro encontrado como exemplo
+                     
                         Contato original = encontrados.get(0);
                         System.out.println("Contato atual:\n" + original);
                         System.out.print("Novo nome (ou vazio para manter): ");
@@ -102,13 +104,12 @@ public class Main {
                         System.out.print("Adicionar email (ou vazio): ");
                         String ne = sc.nextLine();
                         if (!ne.isBlank()) original.adicionarEmail(ne);
-                        // salva substituindo
                         agenda.editarContato(encontrados.get(0).getNome(), original);
                         System.out.println("Contato editado.");
                     }
                     break;
 
-                case "5": // remover
+                case "5": 
                     System.out.print("Nome do contato a remover: ");
                     String rnome = sc.nextLine();
                     boolean ok = agenda.removerContatoPorNome(rnome);
@@ -120,6 +121,5 @@ public class Main {
             }
         }
         sc.close();
-        System.out.println("Encerrando.");
     }
 }
