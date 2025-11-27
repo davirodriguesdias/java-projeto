@@ -3,7 +3,8 @@
 Olá, me chamo Davi. Apresento um projeto desenvolvido para a disciplina de Programação Orientada a Objetos. Ele consiste em uma **Agenda de Contatos**, na qual permite adicionar, listar, buscar, editar e remover contatos, utilizando os conceitos fundamentais de POO.
 
 ---
-## 🚀 Funcionalidades Implementadas
+## 🚀 Fu
+ncionalidades Implementadas
 
 - **Adicionar contato** (pessoal ou profissional)
 - **Listar todos os contatos**
